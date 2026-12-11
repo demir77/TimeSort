@@ -1,4 +1,6 @@
 ![TimeSort](screenshot.png)
+![TimeSort](screenshot2.png)
+![TimeSort](screenshot3.png)
 
 # TimeSort - Organize Your Messy Photos by Date
 # TimeSort - Dağınık Fotoğraflarını Tarihe Göre Düzenle
