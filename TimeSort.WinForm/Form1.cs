@@ -190,7 +190,7 @@ namespace TimeSort.WinForm
                     progress.Style = System.Windows.Forms.ProgressBarStyle.Blocks;
                     progress.Maximum = 100;
                     progress.Value = progress.Maximum;
-                    lblDurum.Text = $"{bulunanSayi} dosya bulundu ve eklendi.";
+                    lblDurum.Text = aktifDil == "EN" ? $"{bulunanSayi} new files added." : $"{bulunanSayi} dosya bulundu ve eklendi.";
 
                     if (bulunanSayi == 0)
                     {
