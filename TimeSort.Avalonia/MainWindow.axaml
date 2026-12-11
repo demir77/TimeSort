@@ -1,0 +1,49 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="TimeSort.Avalonia.MainWindow"
+        Title="V1.0 TimeSort - Organize Your Messy Photos by Date"
+        Width="700" Height="700">
+	<ScrollViewer>
+		<StackPanel Margin="20" Spacing="12">
+			<ComboBox x:Name="cmbDil" SelectedIndex="0" Width="150" SelectionChanged="CmbDil_SelectionChanged">
+				<ComboBoxItem Content="English" />
+				<ComboBoxItem Content="Türkçe" />
+			</ComboBox>
+
+			<TextBlock x:Name="lblAciklama" TextWrapping="Wrap" Foreground="Gray" FontSize="13"
+			  Text="Automatically sorts thousands of mixed photos and videos into YEAR / MONTH folders by the date they were taken." />
+
+			<TextBlock x:Name="lbl1" Text="1. Select Photos / Videos (File or Folder):" FontWeight="Bold" />
+			<StackPanel Orientation="Horizontal" Spacing="10">
+				<Button x:Name="btnDosyaEkle" Content="📁 Add Files" Click="BtnDosyaEkle_Click" />
+				<Button x:Name="btnKlasorEkle" Content="📂 Add Folder" Click="BtnKlasorEkle_Click" />
+				<Button x:Name="btnTemizle" Content="Clear" Click="BtnTemizle_Click" />
+				<Button x:Name="btnHakkinda" Content="About" Click="BtnHakkinda_Click" />
+			</StackPanel>
+
+			<TextBlock x:Name="lblSayi" Text="0 files selected" />
+			<ListBox x:Name="lstSecilenler" Height="170" />
+
+			<TextBlock x:Name="lbl2" Text="2. Select Target Folder (Will be created here):" FontWeight="Bold" />
+			<StackPanel Orientation="Horizontal" Spacing="10">
+				<TextBox x:Name="txtHedef" Watermark="Target folder..." Width="480" />
+				<Button x:Name="btnHedefSec" Content="Browse..." Click="BtnHedefSec_Click" />
+			</StackPanel>
+
+			<StackPanel Orientation="Horizontal" Spacing="5">
+				<CheckBox x:Name="chkTasi" IsChecked="True" />
+				<TextBlock x:Name="lblTasi" Text="MOVE instead of copy (Delete from source)" VerticalAlignment="Center" />
+			</StackPanel>
+
+			<Button x:Name="btnBasla" Content="3. START ORGANIZING" Background="#512BD4" Foreground="White" Height="50" HorizontalAlignment="Stretch" HorizontalContentAlignment="Center" Click="BtnBasla_Click" />
+			<ProgressBar x:Name="progress" Minimum="0" Maximum="100" Value="0" Height="20" />
+			<TextBlock x:Name="lblDurum" Text="Ready." />
+
+			<StackPanel Orientation="Horizontal" Spacing="10">
+				<TextBlock Text="Log:" FontWeight="Bold" />				
+			</StackPanel>
+			<ListBox x:Name="lstLog" Height="180" />
+			<TextBlock Text="TimeSort v1.0 - Reads EXIF, file name and file date" HorizontalAlignment="Center" Foreground="Gray" FontSize="12" />
+		</StackPanel>
+	</ScrollViewer>
+</Window>
