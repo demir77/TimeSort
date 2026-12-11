@@ -3,3 +3,6 @@ obj/
 .vs/
 *.user
 *.suo
+TimeSort.WinFormSetup/Debug/
+TimeSort.WinFormSetup/Release/
+*.msi
